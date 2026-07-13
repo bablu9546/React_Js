@@ -1,10 +1,12 @@
-
+import Subject from "./Subject";
 
 export default function Student(){
+
+    
     return(
-    <div style={{textAlign:'center'}}>
-        <h4>Student Page</h4>
-        
-    </div>
+        <div style={{backgroundColor:'green', padding:10}}>
+            <h1>Studnet Component</h1>
+            <Subject/>
+        </div>
     )
 }
